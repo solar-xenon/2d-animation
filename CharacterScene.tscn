@@ -1,0 +1,268 @@
+[gd_scene load_steps=10 format=3 uid="uid://c13j2afy6ch6f"]
+
+[ext_resource type="Script" uid="uid://burv1spkyottd" path="res://character_2d.gd" id="1_f6yen"]
+[ext_resource type="Texture2D" uid="uid://bcpc3asoqfo7b" path="res://assets/New Piskel (15).png" id="2_brj6o"]
+[ext_resource type="Texture2D" uid="uid://cc5ycrebm41go" path="res://assets/New Piskel (13).png" id="3_hxe4t"]
+[ext_resource type="Texture2D" uid="uid://1awx66w6pxkt" path="res://assets/New Piskel (12).png" id="4_qw2ju"]
+[ext_resource type="Texture2D" uid="uid://cwbm4rbq7bwf4" path="res://assets/New Piskel (11).png" id="5_ngyv4"]
+
+[sub_resource type="Animation" id="Animation_brj6o"]
+resource_name = "idle"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/Root:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0174533, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton2D/Root/Torso:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0349066, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Skeleton2D/Root/Torso/Head:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [1.56556, 1.60047, 1.56556]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Skeleton2D/Root/Torso/Arm_L:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0698132, 0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Skeleton2D/Root/Torso/Arm_R:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -0.0698132, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_hxe4t"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/Root/Torso:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton2D/Root:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Skeleton2D/Root/Torso/Head:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.56556]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Skeleton2D/Root/Torso/Arm_L:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Skeleton2D/Root/Torso/Arm_R:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.0698132]
+}
+
+[sub_resource type="Animation" id="Animation_qw2ju"]
+resource_name = "death"
+length = 1.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/Root:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 0.9, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0174533, 0.0, -0.0174533, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton2D/Root/Torso:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 0.9, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.919789, 1.76976, 0.849975, 0.884882]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Skeleton2D/Root/Torso/Head:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 0.9, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [1.56556, -1.50098, -1.37183, 3.16254, -0.0663225]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Skeleton2D/Root/Torso/Arm_L:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 0.9, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.261799, 0.994838, -0.261799, -1.63188, 0.261799]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Skeleton2D/Root/Torso/Arm_R:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 0.9, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.261799, 0.0, -1.40499, 0.0, -2.02284]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ngyv4"]
+_data = {
+&"RESET": SubResource("Animation_hxe4t"),
+&"death": SubResource("Animation_qw2ju"),
+&"idle": SubResource("Animation_brj6o")
+}
+
+[node name="CharacterScene" type="Node2D"]
+script = ExtResource("1_f6yen")
+
+[node name="Skeleton2D" type="Skeleton2D" parent="."]
+
+[node name="Root" type="Bone2D" parent="Skeleton2D"]
+position = Vector2(140, 93)
+editor_settings/show_bone_gizmo = false
+
+[node name="LegsSprite" type="Sprite2D" parent="Skeleton2D/Root"]
+texture = ExtResource("2_brj6o")
+
+[node name="Torso" type="Bone2D" parent="Skeleton2D/Root"]
+position = Vector2(0, -16)
+editor_settings/show_bone_gizmo = false
+
+[node name="TorsoSprite" type="Sprite2D" parent="Skeleton2D/Root/Torso"]
+position = Vector2(3, 5)
+texture = ExtResource("3_hxe4t")
+
+[node name="Head" type="Bone2D" parent="Skeleton2D/Root/Torso"]
+position = Vector2(-1, -21)
+rotation = 1.56556
+scale = Vector2(1, 1)
+editor_settings/show_bone_gizmo = false
+
+[node name="HeadSprite" type="Sprite2D" parent="Skeleton2D/Root/Torso/Head"]
+position = Vector2(8.06184, -3.87384)
+rotation = -1.55509
+scale = Vector2(0.5625, 0.515625)
+texture = ExtResource("4_qw2ju")
+
+[node name="Arm_L" type="Bone2D" parent="Skeleton2D/Root/Torso"]
+position = Vector2(-11, -5)
+scale = Vector2(1, 1)
+editor_settings/show_bone_gizmo = false
+
+[node name="ArmLeftSprite" type="Sprite2D" parent="Skeleton2D/Root/Torso/Arm_L"]
+position = Vector2(-4, 2)
+scale = Vector2(0.34375, 0.191406)
+texture = ExtResource("5_ngyv4")
+
+[node name="Arm_R" type="Bone2D" parent="Skeleton2D/Root/Torso"]
+position = Vector2(6, -4)
+rotation = -0.0698132
+editor_settings/show_bone_gizmo = false
+
+[node name="ArmRightSprite" type="Sprite2D" parent="Skeleton2D/Root/Torso/Arm_R"]
+position = Vector2(9.00001, 0.999999)
+scale = Vector2(0.335938, 0.234375)
+texture = ExtResource("5_ngyv4")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_ngyv4")
+}
+
+[node name="IdleTimer" type="Timer" parent="."]
+wait_time = 5.0
+one_shot = true
+
+[connection signal="timeout" from="IdleTimer" to="." method="_on_IdleTimer_timeout"]
